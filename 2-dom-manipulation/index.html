@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOM Manipulation Demo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1 id="main-heading">DOM Manipulation with JavaScript & jQuery</h1>
+
+    <!-- Section 1: Change text via innerHTML -->
+    <section class="card" id="section-text">
+      <h2 class="section-title">1. Change Text (innerHTML)</h2>
+      <p id="dynamic-text">This is the original text. Click the button to change it.</p>
+      <button id="btn-change-text" class="btn">Change Text</button>
+    </section>
+
+    <!-- Section 2: Change CSS properties -->
+    <section class="card" id="section-css">
+      <h2 class="section-title">2. Change CSS Properties</h2>
+      <p id="styled-text">Watch my color and position change!</p>
+      <button id="btn-change-css" class="btn">Change Style</button>
+    </section>
+
+    <!-- Section 3: Change image source -->
+    <section class="card" id="section-image">
+      <h2 class="section-title">3. Change Image Source</h2>
+      <img id="demo-img" src="https://picsum.photos/seed/nature/300/160" alt="Demo image" />
+      <br/>
+      <button id="btn-change-img" class="btn">Change Image</button>
+    </section>
+
+    <!-- Section 4: Add a text node -->
+    <section class="card" id="section-node">
+      <h2 class="section-title">4. Add / Delete a Node</h2>
+      <ul id="item-list">
+        <li>Item One</li>
+        <li>Item Two</li>
+      </ul>
+      <button id="btn-add-node" class="btn">Add Node</button>
+      <button id="btn-delete-node" class="btn btn-danger">Delete Last Node</button>
+    </section>
+
+    <!-- Section 5: jQuery operations -->
+    <section class="card" id="section-jquery">
+      <h2 class="section-title">5. jQuery Operations</h2>
+
+      <!-- Change button text -->
+      <button id="btn-toggle-text" class="btn">Click to Change My Text</button>
+      <br/><br/>
+
+      <!-- Background image -->
+      <div id="bg-box">Click button below to set a background image</div>
+      <button id="btn-set-bg" class="btn" style="margin-top:10px;">Set Background Image</button>
+      <br/><br/>
+
+      <!-- Form data access -->
+      <form id="demo-form">
+        <input type="text" id="form-name" placeholder="Enter your name" class="form-input" />
+        <input type="email" id="form-email" placeholder="Enter your email" class="form-input" />
+        <button type="button" id="btn-get-form" class="btn">Get Form Data</button>
+      </form>
+      <p id="form-output"></p>
+
+      <!-- Add attribute -->
+      <br/>
+      <img id="attr-img" src="https://picsum.photos/seed/city/300/120" alt="before attr" />
+      <br/>
+      <button id="btn-add-attr" class="btn" style="margin-top:8px;">Add title Attribute via jQuery</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

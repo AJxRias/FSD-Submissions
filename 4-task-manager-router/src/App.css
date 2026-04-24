@@ -1,0 +1,2 @@
+.app-wrapper { min-height: 100vh; display: flex; flex-direction: column; }
+.page-content { flex: 1; padding: 40px 16px; display: flex; justify-content: center; }

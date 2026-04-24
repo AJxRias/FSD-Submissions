@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEasy – Product Catalog</title>
+  <link rel="stylesheet" href="store.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <h1>🛍️ ShopEasy</h1>
+      <a href="/admin/index.html" class="admin-link">Admin Panel →</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="search-bar-wrapper">
+      <input type="text" id="search-input" placeholder="Search products..." />
+      <select id="category-filter">
+        <option value="">All Categories</option>
+      </select>
+    </div>
+
+    <div id="loading" class="loading">Loading products...</div>
+    <div id="error-msg" class="error hidden"></div>
+    <div id="product-grid" class="product-grid"></div>
+    <p id="no-results" class="no-results hidden">No products found.</p>
+  </main>
+
+  <!-- Product Detail Modal -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-box">
+      <button id="modal-close">✕</button>
+      <img id="modal-img" src="" alt="" />
+      <div class="modal-info">
+        <span id="modal-category" class="modal-cat"></span>
+        <h2 id="modal-name"></h2>
+        <p id="modal-desc"></p>
+        <div class="modal-footer">
+          <span id="modal-price" class="modal-price"></span>
+          <span id="modal-stock" class="modal-stock"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="store.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* ===== External CSS using tag, class, and ID selectors ===== */
+
+/* Tag selector */
+body {
+  background-color: #f4f6f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1 {
+  text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* ID selector */
+#hero-banner {
+  background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+  padding: 20px 0;
+}
+
+#form-card {
+  border-radius: 16px;
+  border: none;
+}
+
+#submit-btn {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px;
+  letter-spacing: 0.4px;
+  border-radius: 8px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+#submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(26, 115, 232, 0.4);
+}
+
+#page-footer {
+  background: #2c3e50;
+  color: #ecf0f1;
+  margin-top: 60px;
+}
+
+#workshop-error {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+/* Class selectors */
+.event-date {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-top: 8px;
+}
+
+.required-label::after {
+  content: ' *';
+  color: #dc3545;
+}
+
+.workshop-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.workshop-option {
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.workshop-option:has(input:checked) {
+  border-color: #1a73e8;
+  background: #e8f0fe;
+}
+
+.ws-icon {
+  font-size: 1.1em;
+  margin-right: 4px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 0.2rem rgba(26,115,232,0.2);
+}
+
+@media (max-width: 576px) {
+  .workshop-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,8 @@
+.about-page { width:100%; max-width:560px; }
+.about-card { background:#fff; border-radius:16px; padding:32px; box-shadow:0 4px 20px rgba(0,0,0,0.08); }
+.about-card h2 { font-size:1.5rem; color:#2d3748; margin-bottom:14px; }
+.about-card h3 { font-size:1.1rem; color:#4a5568; margin:20px 0 10px; }
+.about-card p { color:#718096; line-height:1.7; }
+.about-card ul { padding-left:20px; color:#4a5568; line-height:2; }
+.back-link { display:inline-block; margin-top:24px; color:#667eea; text-decoration:none; font-weight:500; }
+.back-link:hover { text-decoration:underline; }
